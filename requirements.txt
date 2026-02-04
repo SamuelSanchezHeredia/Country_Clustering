@@ -1,0 +1,29 @@
+# Core Data Analysis Libraries
+numpy>=1.21.0,<1.24
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Visualization Libraries
+matplotlib>=3.7.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Machine Learning Libraries
+scikit-learn>=1.3.0
+kneed>=0.8.5
+statsmodels>=0.14.0
+patsy>=0.5.3
+
+# Streamlit and Web App Dependencies
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+
+# Data Profiling
+ydata-profiling>=4.5.0
+streamlit-pandas-profiling>=0.1.3
+
+# Jupyter Notebook Dependencies (for ipynb execution)
+jupyter==1.0.0
+ipykernel==6.27.1
+ipython==8.18.1
+jupyter-client==8.6.0
